@@ -1,0 +1,13 @@
+apiVersion: vendir.k14s.io/v1alpha1
+directories:
+- contents:
+  - helmChart:
+      appVersion: v1.19.1
+      version: v1.19.1
+    path: chart
+  - githubRelease:
+      tag: v1.19.1
+      url: https://api.github.com/repos/cert-manager/cert-manager/releases/254726664
+    path: manifests
+  path: upstream
+kind: LockConfig
